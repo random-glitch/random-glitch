@@ -11,3 +11,4 @@ Electrical fault-finding and industrial automation specialist (25+ years) buildi
 | Repository | Focus |
 |---|---|
 | [`fluke43b`](https://github.com/random-glitch/fluke43b) | Linux driver, CLI, and SQLite/InfluxDB logger for the Fluke 43B Power Quality Analyzer over its optical IR serial link (protocol RE, binary waveform & harmonics decoders, offline tests) |
+| [`storey-ddr3`](https://github.com/random-glitch/storey-ddr3) | Hardware-timed DDR3-1600 ECC bandwidth, random-access latency, integrity, and thermal/power benchmark for the Stratix V Storey Peak (Catapult v2) FPGA card |
