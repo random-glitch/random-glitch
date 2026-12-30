@@ -8,4 +8,6 @@ Electrical fault-finding and industrial automation specialist (25+ years) buildi
 - **Multi-sensor embedded systems:** radiometric thermal + RGB payloads, GPS/PPS time sync, stereo calibration, and BLE telemetry
 
 ### Projects
-*(Links added here as each release is published.)*
+| Repository | Focus |
+|---|---|
+| [`fluke43b`](https://github.com/random-glitch/fluke43b) | Linux driver, CLI, and SQLite/InfluxDB logger for the Fluke 43B Power Quality Analyzer over its optical IR serial link (protocol RE, binary waveform & harmonics decoders, offline tests) |
