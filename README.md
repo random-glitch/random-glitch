@@ -8,7 +8,7 @@ I work on machine learning and the hardware it runs on: language model training,
 | Project | |
 |---|---|
 | [`awake-asleep`](https://github.com/random-glitch/awake-asleep) | Ternary language model with continual learning. 263.6 tok/s on three Stratix V cards |
-| [`fly-brain-fpga`](https://github.com/random-glitch/fly-brain-fpga) | Learning in a 138,639-neuron fruit-fly brain model. Software reproduction complete, FPGA design next |
+| [`fly-brain-fpga`](https://github.com/random-glitch/fly-brain-fpga) | Learning in a 138,639-neuron fruit-fly brain model. Fixed-point integer model (5/5 seeds, 0 overflows) and 2.3x RT DDR3 cycle model passed; RTL next |
 
 ### Embedded Linux
 | Project | |
