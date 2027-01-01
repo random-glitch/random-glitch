@@ -9,6 +9,7 @@ I work on machine learning and the hardware it runs on: language model training,
 |---|---|
 | [`awake-asleep`](https://github.com/random-glitch/awake-asleep) | Ternary language model with continual learning. 263.6 tok/s on three Stratix V cards |
 | [`fly-brain-fpga`](https://github.com/random-glitch/fly-brain-fpga) | Whole 138,639-neuron / 15.1M-synapse fruit-fly connectome running bit-exact on one Stratix V card in DDR3 at 2.30x RT (2.26x RT at 10 Hz, 0/138,639 mismatches over 10 s); on-chip learning next |
+| `flycraft` | Fruit-fly connectome as a Minecraft player, with no planner, language model or pathfinder. Go and FPGA, in development |
 
 ### Embedded Linux
 | Project | |
